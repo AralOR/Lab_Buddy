@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build / intermediate outputs (regenerate with build.py and io_board scripts)
+*.so
+*.npy
+verification/render/*.stl
+*.gcode
+
+# KiCad local files
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets (never commit)
+.env
+*.key
+*.pem

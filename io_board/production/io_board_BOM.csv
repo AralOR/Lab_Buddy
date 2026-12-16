@@ -1,0 +1,39 @@
+Comment,Designator,Footprint,Qty,MPN / suggestion,Assembly,LCSC Part #,JLC type
+Pi GPIO 2x20 stacking,J1,PinSocket_2x20_P2.54mm_Vertical,1,"2x20 stacking header, 8.5 mm socket, >=10 mm pins (e.g. Adafruit 1979)",hand-soldered (THT / connector),,
+0.5A,F1,Fuse_1206_3216Metric,1,Bourns MF-NSMF050-2 (0.5 A hold),SMD (JLC assembly),C75464,E
+2A,F2,Fuse_1206_3216Metric,1,Bourns MF-NSMF200-2 (2.0 A hold; display ~1 A + fan + servo),SMD (JLC assembly),C89656,E
+10u,"C1,C2",C_0805_2012Metric,2,10 uF 16 V X5R 0805,SMD (JLC assembly),C15850,B
+TCA9555PWR,U1,TSSOP-24_4.4x7.8mm_P0.65mm,1,TI TCA9555PWR,SMD (JLC assembly),C465732,E
+100n,"C3,C4",C_0603_1608Metric,2,100 nF X7R 0603,SMD (JLC assembly),C14663,B
+A0,JP1,SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm,1,,solder jumper (no part),,
+A1,JP2,SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm,1,,solder jumper (no part),,
+A2,JP3,SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm,1,,solder jumper (no part),,
+100,"RU1,RU2,RU3,RU4,RP1,RU5,RU6",R_0603_1608Metric,7,100 R 1% 0603,SMD (JLC assembly),C22775,B
+33,"RW1,RW2,RS1,RS2,RS3,RS4,RS5,RS6,RS7,RS8,RS9,RS10,RS11",R_0603_1608Metric,13,33 R 1% 0603,SMD (JLC assembly),C23140,B
+4k7,"RPU1,RPU2,RPU3",R_0603_1608Metric,3,4.7 k 0603,SMD (JLC assembly),C23162,B
+I2C3 SDA PU,JP4,SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,1,,solder jumper (no part),,
+I2C3 SCL PU,JP5,SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,1,,solder jumper (no part),,
+1W PU,JP6,SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,1,,solder jumper (no part),,
+VTref=3V3,JP7,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,1,,solder jumper (no part),,
+74LVC1G07,U2,SOT-23-5,1,SN74LVC1G07DBVR,SMD (JLC assembly),C7829,E
+1k,RT1,R_0603_1608Metric,1,1 k 0603,SMD (JLC assembly),C21190,B
+10k,RT2,R_0603_1608Metric,1,10 k 0603,SMD (JLC assembly),C25804,B
+FAN (4 pin PWM),J15,FanPinHeader_1x04_P2.54mm_Vertical,1,4 pin PC fan header (Molex 47053-1000),hand-soldered (THT / connector),,
+DISPLAY 5V,J22,PinHeader_1x03_P2.54mm_Vertical,1,1x3 pin header 2.54 (Touch Display 2 power cable),hand-soldered (THT / connector),,
+Qwiic I2C1,"J3,J4",JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,2,JST BM04B-SRSS-TB,SMD (JLC assembly),C160390,E
+Qwiic I2C3,J5,JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,1,JST BM04B-SRSS-TB,SMD (JLC assembly),C160390,E
+UART0 FTDI,J7,PinHeader_1x06_P2.54mm_Vertical,1,1x6 pin header 2.54,hand-soldered (THT / connector),,
+SWD Cortex-10,J8,PinHeader_2x05_P1.27mm_Vertical_SMD,1,Samtec FTSH-105-01-L-DV-K (keyed),hand-soldered (THT / connector),,
+1-Wire,J9,PinHeader_1x03_P2.54mm_Vertical,1,1x3 pin header 2.54,hand-soldered (THT / connector),,
+PWM servo,J14,PinHeader_1x03_P2.54mm_Vertical,1,1x3 pin header 2.54,hand-soldered (THT / connector),,
+PWR,J12,PinHeader_1x04_P2.54mm_Vertical,1,1x4 pin header 2.54,hand-soldered (THT / connector),,
+I2C1,J6,PinHeader_1x04_P2.54mm_Vertical,1,1x4 pin header 2.54,hand-soldered (THT / connector),,
+SPI0,J10,PinHeader_1x08_P2.54mm_Vertical,1,1x8 pin header 2.54,hand-soldered (THT / connector),,
+SPI1 / I2S,J11,PinHeader_1x06_P2.54mm_Vertical,1,1x6 pin header 2.54,hand-soldered (THT / connector),,
+CTRL,J13,PinHeader_1x08_P2.54mm_Vertical,1,1x8 pin header 2.54,hand-soldered (THT / connector),,
+I2C MUX,J16,IDC-Header_2x05_P2.54mm_Vertical,1,2x5 box header 2.54 (keyed),hand-soldered (THT / connector),,
+SPI0 MUX,J17,IDC-Header_2x05_P2.54mm_Vertical,1,2x5 box header 2.54 (keyed),hand-soldered (THT / connector),,
+SPI1/I2S MUX,J18,IDC-Header_2x05_P2.54mm_Vertical,1,2x5 box header 2.54 (keyed),hand-soldered (THT / connector),,
+UART MUX,J19,IDC-Header_2x05_P2.54mm_Vertical,1,2x5 box header 2.54 (keyed),hand-soldered (THT / connector),,
+SWD MUX,J20,IDC-Header_2x05_P2.54mm_Vertical,1,2x5 box header 2.54 (keyed),hand-soldered (THT / connector),,
+1W/PWM MUX,J21,IDC-Header_2x05_P2.54mm_Vertical,1,2x5 box header 2.54 (keyed),hand-soldered (THT / connector),,
