@@ -9,7 +9,7 @@ A vintage-Macintosh-style **Raspberry Pi 5 lab computer**: a fully 3D-printable 
 | Version | v15.2 |
 | Size | 270 × 200 × 280 mm (296 mm with feet, ≈ 502 mm wide with wings open) |
 | Filament | ≈ 1.15 kg PETG in total |
-| Parts cost | ≈ €412 (Dec 2026, incl. VAT, excl. Pi 5 and its power supply) |
+| Parts cost | ≈ €386 (Dec 2026, incl. VAT, excl. Pi 5 and its power supply) |
 | Supports | none needed |
 | Model | fully parametric Python (`build.py`) |
 
@@ -39,7 +39,7 @@ The complete list (every part, source, quantity, price, link and check status) i
 
 Prices and stock were checked on 15 Dec 2026; check again before ordering. Below the total, the sheet has a **price calculator**: type the number of units and choose whether filament and screws are included; pack sizes and minimum orders are taken into account.
 
-**Building several?** [`parts_list_5x.xlsx`](parts_list_5x.xlsx) has the quantities for 5 units, rounded up to real pack sizes, with an order per shop. Buying for 5 at once costs ≈ €1,524 (≈ €305 per unit, excl. Pi 5 and power supply). One JLCPCB order (≈ €65) gives all five I/O boards assembled, since JLCPCB makes boards in batches of 5 anyway.
+**Building several?** [`parts_list_5x.xlsx`](parts_list_5x.xlsx) has the quantities for 5 units, rounded up to real pack sizes, with an order per shop. Buying for 5 at once costs ≈ €1,394 (≈ €279 per unit, excl. Pi 5 and power supply). One JLCPCB order (≈ €65) gives all five I/O boards assembled, since JLCPCB makes boards in batches of 5 anyway.
 
 ## Printing
 

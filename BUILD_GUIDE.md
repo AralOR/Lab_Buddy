@@ -89,7 +89,7 @@ All parts, together with their links and check notes, are in **`parts_list.xlsx`
 | Raspberry Pi Active Cooler (SC1148) | Conrad, order no. 2987280 | €6.49 | Plugs into the Pi 5's own fan connector. |
 | Joy-it SBC-FAN-303010 case fan, 30 mm 5 V | voelkner.de (Conrad group), item no. D578771 | €2.36 | Mounts on the rear wall with fan_adapter_30mm and blows the air out. 4 screws + 4 nuts come in the box. |
 | 12 mm panel push button, momentary, 1 NO contact (TRU COMPONENTS GQ12B-S) | Conrad, order no. 701256 | €6.49 | Sits in the 12 mm hole in the rear wall; connects with 2 wires to the Pi 5's J2 power-button header. Stainless steel, M12 thread, screw terminals. |
-| HAMTYSAN 10.1" HDMI touch display (HCIK101V.CC) | Amazon, ASIN B0B9M5SCG4 | €92.00 | 1024 × 600, 5-point capacitive. Slides sideways into the channel of the left half. The straight cables and the stand from the box are not used. |
+| HAMTYSAN 10.1" HDMI touch display (HCIK101V.CC) | Amazon, ASIN B0B9M5SCG4 | €66.00 | 1024 × 600, 5-point capacitive. Slides sideways into the channel of the left half. The straight cables and the stand from the box are not used. |
 | microSD card, SanDisk Ultra A1, 32 GB | BerryBase, 619659184155 | €17.90 | The Pi's operating system. |
 
 **Cables and adapters:**
@@ -339,9 +339,9 @@ Section totals of the prices in the parts list (xlsx). The Raspberry Pi 5, the 2
 | 40-pin GPIO ribbon cable, female-female, 15 cm (Joy-it RB-CON+01) | €5.48 |
 | *Subtotal* | *€57.74* |
 | **Display and storage** | |
-| HAMTYSAN 10.1" HDMI touch display (HCIK101V.CC) | €92.00 |
+| HAMTYSAN 10.1" HDMI touch display (HCIK101V.CC) | €66.00 |
 | microSD card, SanDisk Ultra A1, 32 GB | €17.90 |
-| *Subtotal* | *€109.90* |
+| *Subtotal* | *€83.90* |
 | **Screws and small hardware** | |
 | M3 heat-set insert, M3 × 5.7, pack of 100 (ruthex RX-M3x5.7) | €8.99 |
 | M3 × 10 socket head cap screw (DIN 912, A2) | €1.71 |
@@ -369,7 +369,7 @@ Section totals of the prices in the parts list (xlsx). The Raspberry Pi 5, the 2
 | **Filament** | |
 | PETG filament 1.75 mm, 1 kg (3DJAKE easyPETG, black) | €49.98 |
 | *Subtotal* | *€49.98* |
-| **Total** | **€411.75** |
+| **Total** | **€385.75** |
 
 - €60.00 of the total is the JLCPCB estimate (€50–70; the exact amount is shown in the cart). The optional felt tape (€10.29) is also in the total.
 - Without the display, microSD card and cables ≈ €244. Without the I/O board as well ≈ €178.
