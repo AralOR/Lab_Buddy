@@ -26,3 +26,6 @@ Thumbs.db
 .env
 *.key
 *.pem
+
+# FPC check meshes
+preview/
