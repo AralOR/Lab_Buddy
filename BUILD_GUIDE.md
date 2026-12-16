@@ -417,7 +417,7 @@ Section totals of the prices in the parts list (xlsx). The Raspberry Pi 5, the 2
    - Mount the Pi on the sled (4 × M2.5×6) and fit the Active Cooler.
    - If you want, mount an M.2 HAT+ on the posts in front of it.
    - Plug **the 40-pin ribbon cable** into the Pi (red wire at pin 1). Fold the cable forward and upward.
-   - Connect the J2 button wires (the 2 Dupont wires coming from the button's screw terminals).
+   - Connect the J2 button wires (the 2 Dupont wires coming from the button's screw terminals). J2 on the Pi 5 is only 2 bare holes: first solder 2 pins from the spare 1 × 40 header into it.
    - Plug **the USB-C angle adapter** (Delock 60048) into the Pi's USB-C port; its female end must face the **front** of the sled (if it faces the rear, the plug collides with the HDMI plug head).
    - Plug the male plug of **the straight extension** into the adapter. Turn the cable back in a wide U just in front of the strain relief and run it to the rear **over** the plug and the adapter; fix it on top of the plug with a cable tie or tape. If the U is too tight, lay the cable over the front section of the sled (the HAT position).
    - Past the adapter, shift the cable toward the switch side so it passes beside the HDMI1 port (the HDMI plug head will be plugged in there).
