@@ -39,6 +39,8 @@ The complete list (every part, source, quantity, price, link and check status) i
 
 Prices and stock were checked on 15 Dec 2026; check again before ordering.
 
+**Building several?** [`parts_list_5x.xlsx`](parts_list_5x.xlsx) has the quantities for 5 units, rounded up to real pack sizes, with an order per shop. Buying for 5 at once costs ≈ €1,524 (≈ €305 per unit, excl. Pi 5 and power supply) instead of ≈ €2,059 for five single-unit orders; most of the saving is one JLCPCB order for all five I/O boards.
+
 ## Printing
 
 Recommended: print the split plates.
@@ -101,6 +103,7 @@ All images are renders of the model.
 build.py                 parametric model (generates all printable files)
 BUILD_GUIDE.md           full build guide
 parts_list.xlsx          bill of materials with links and prices
+parts_list_5x.xlsx       the same for building 5 units
 *.3mf, single_plate_*    ready-to-slice print plates
 stl_parts/               individual parts in print orientation
 preview/                 parts and hardware mock-ups in assembly position
