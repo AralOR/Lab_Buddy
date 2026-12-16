@@ -37,7 +37,7 @@ The complete list (every part, source, quantity, price, link and check status) i
 - **I/O board:** ordered from JLCPCB with the files in `io_board/production/` (Gerbers, BOM, CPL).
 - **Assumed already owned:** Raspberry Pi 5, official 27 W USB-C power supply, Ethernet cable.
 
-Prices and stock were checked on 15 Dec 2026; check again before ordering.
+Prices and stock were checked on 15 Dec 2026; check again before ordering. Below the total, the sheet has a **price calculator**: type the number of units and choose whether filament and screws are included; pack sizes and minimum orders are taken into account.
 
 **Building several?** [`parts_list_5x.xlsx`](parts_list_5x.xlsx) has the quantities for 5 units, rounded up to real pack sizes, with an order per shop. Buying for 5 at once costs ≈ €1,524 (≈ €305 per unit, excl. Pi 5 and power supply). One JLCPCB order (≈ €65) gives all five I/O boards assembled, since JLCPCB makes boards in batches of 5 anyway.
 
