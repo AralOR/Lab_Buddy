@@ -39,7 +39,7 @@ The complete list (every part, source, quantity, price, link and check status) i
 
 Prices and stock were checked on 15 Dec 2026; check again before ordering.
 
-**Building several?** [`parts_list_5x.xlsx`](parts_list_5x.xlsx) has the quantities for 5 units, rounded up to real pack sizes, with an order per shop. Buying for 5 at once costs ≈ €1,524 (≈ €305 per unit, excl. Pi 5 and power supply) instead of ≈ €2,059 for five single-unit orders; most of the saving is one JLCPCB order for all five I/O boards.
+**Building several?** [`parts_list_5x.xlsx`](parts_list_5x.xlsx) has the quantities for 5 units, rounded up to real pack sizes, with an order per shop. Buying for 5 at once costs ≈ €1,524 (≈ €305 per unit, excl. Pi 5 and power supply). One JLCPCB order (≈ €65) gives all five I/O boards assembled, since JLCPCB makes boards in batches of 5 anyway.
 
 ## Printing
 
